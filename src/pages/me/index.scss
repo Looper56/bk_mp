@@ -1,0 +1,116 @@
+.me-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8f8f8;
+}
+
+.user-card {
+  padding: 30px 20px;
+  background-color: #1296db;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background-color: #eee;
+}
+
+.nickname {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.not-login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-tip {
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.login-btn {
+  width: 160px;
+  height: 40px;
+  line-height: 40px;
+  font-size: 14px;
+}
+
+.menu-section {
+  margin: 15px;
+  border-radius: 10px;
+  background-color: #fff;
+  overflow: hidden;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item-left {
+  display: flex;
+  align-items: center;
+}
+
+.menu-item-icon {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.menu-item-title {
+  font-size: 16px;
+  color: #333;
+}
+
+.menu-item-arrow {
+  font-size: 20px;
+  color: #ccc;
+}
+
+.logout-section {
+  margin: 15px;
+}
+
+.logout-btn {
+  width: 100%;
+  background-color: #fff;
+  color: #ff4d4f;
+  border: none;
+  border-radius: 10px;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.version {
+  font-size: 12px;
+  color: #999;
+}
